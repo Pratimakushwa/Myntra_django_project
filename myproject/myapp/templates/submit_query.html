@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}<title>Submit Query</title>{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+    <h3 class="text-center mb-4">Submit Your Query</h3>
+    
+    <form action="{% url 'submit_query' %}" method="POST">
+        {% csrf_token %}
+        <div class="mb-3">
+            <textarea name="query" class="form-control" placeholder="Type your query here" required></textarea>
+        </div>
+        <div class="text-center">
+            <button type="submit" class="btn btn-primary">Submit Query</button>
+        </div>
+    </form>
+</div>
+{% endblock %}

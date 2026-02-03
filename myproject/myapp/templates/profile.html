@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+
+{% block title %}
+<title>User Profile</title>
+{% endblock title %}
+
+{% block content %}
+
+<!-- Submit Query Button -->
+
+<div class="container mt-5">
+    <div class="mt-2 text-center">
+    <a href="{% url 'submit_query' %}" class="btn btn-success mt-3">Add Query</a>
+    <a href="{% url 'my_queries' %}" class="btn btn-primary mt-3">My Queries</a>
+
+   </div>
+
+    <h1 class="mb-4 text-center">User Profile</h1>
+
+    {% if userdata %}
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="card shadow-sm">
+                <div class="card-body">
+
+                    <!-- Profile Picture -->
+                    {% if userdata.profile_pic %}
+                    <div class="text-center mb-4">
+                        <img src="{{ userdata.profile_pic.url }}" alt="Profile Picture" class="img-thumbnail" width="150">
+                    </div>
+                    {% endif %}
+
+                    <!-- User Info -->
+                    <ul class="list-group list-group-flush mb-4">
+                        <li class="list-group-item"><strong>Name:</strong> {{ userdata.name }}</li>
+                        <li class="list-group-item"><strong>Email:</strong> {{ userdata.email }}</li>
+                        <li class="list-group-item"><strong>Contact:</strong> {{ userdata.contact }}</li>
+                        <li class="list-group-item"><strong>Gender:</strong> {{ userdata.gender }}</li>
+                        <li class="list-group-item"><strong>Qualification:</strong> {{ userdata.qualification }}</li>
+                        <li class="list-group-item"><strong>Education:</strong> {{ userdata.education }}</li>
+                        <li class="list-group-item"><strong>Details:</strong> {{ userdata.details }}</li>
+                    </ul>
+
+                    <!-- Files -->
+                    <!-- <div class="d-flex flex-column gap-2">
+                        {% if userdata.audio %}
+                        <a href="{{ userdata.audio.url }}" target="_blank" class="btn btn-primary">Listen Audio</a>
+                        {% endif %}
+                        {% if userdata.video %}
+                        <a href="{{ userdata.video.url }}" target="_blank" class="btn btn-success">Watch Video</a>
+                        {% endif %}
+                        {% if userdata.document %}
+                        <a href="{{ userdata.document.url }}" target="_blank" class="btn btn-warning">View Document</a>
+                        {% endif %}
+                    </div> -->
+
+                    <!-- Logout Button -->
+                    <div class="mt-4 text-center">
+                        <a href="{% url 'logout' %}" class="btn btn-danger">Logout</a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    {% else %}
+    <div class="alert alert-warning text-center">
+        No user data found. Please <a href="{% url 'login' %}">login</a>.
+    </div>
+    {% endif %}
+</div>
+{% endblock content %}

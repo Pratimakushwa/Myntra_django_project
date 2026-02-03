@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kids Ethnic Fun</title>
+
+  <style>
+    body{
+      font-family: Arial, sans-serif;
+      margin:0;
+    }
+
+    .page{
+      display:flex;
+      padding:30px;
+      gap:30px;
+    }
+
+    /* LEFT FILTER */
+    .filters{
+      width:230px;
+      border-right:1px solid #eee;
+      padding-right:20px;
+    }
+
+    .filters h4{
+      margin-bottom:15px;
+    }
+
+    .filters p{
+      margin:10px 0;
+      color:#444;
+      cursor:pointer;
+    }
+
+    /* RIGHT PRODUCTS */
+    .products{
+      flex:1;
+      display:grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap:25px;
+    }
+
+    .product-card{
+      text-decoration:none;
+      color:black;
+    }
+
+    .product-card img{
+      width:100%;
+      border-radius:6px;
+    }
+
+    .brand{
+      font-size:13px;
+      font-weight:bold;
+      margin-top:8px;
+    }
+
+    .title{
+      font-size:14px;
+      color:#555;
+      margin:4px 0;
+    }
+
+    .price{
+      font-weight:bold;
+      margin-top:4px;
+    }
+
+    .product-card:hover img{
+      transform:scale(1.03);
+      transition:0.3s;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- LEFT FILTER -->
+  <div class="filters">
+    <h4>FILTERS</h4>
+    <p>Gender</p>
+    <p>Categories</p>
+    <p>Brand</p>
+    <p>Color</p>
+    <p>Price</p>
+  </div>
+
+  <!-- RIGHT PRODUCTS -->
+  <div class="products">
+
+    {% for p in products %}
+    <a href="{% url 'product_detail' p.id %}" class="product-card">
+
+      <img src="{{ p.image_url }}">
+
+      <div class="brand">Pspeaches</div>
+      <div class="title">{{ p.title }}</div>
+      <div class="price">₹ {{ p.price }}</div>
+
+    </a>
+    {% endfor %}
+
+  </div>
+
+</div>
+
+</body>
+</html>

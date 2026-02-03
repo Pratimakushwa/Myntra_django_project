@@ -1,0 +1,54 @@
+<!-- <div class="mt-4">
+  <button id="rzp-button" class="btn btn-success">Pay Now</button>
+  <a href="{% url 'cart_page' %}" class="btn btn-outline-secondary ms-2">Back to Cart</a>
+</div>
+
+<script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+<script>
+document.getElementById('rzp-button').onclick = async function(e) {
+    e.preventDefault();
+
+    // Call backend to create Razorpay order
+    let res = await fetch("{% url 'create_order_for_payment' %}");
+    let data = await res.json();
+
+    if (data.error) {
+        alert("Error initiating payment: " + data.error);
+        return;
+    }
+
+    var options = {
+        "key": data.key, // Razorpay key
+        "amount": data.amount, // Amount in paise
+        "currency": "INR",
+        "name": "My Shop",
+        "order_id": data.order_id,
+        "handler": function (response){
+            // Payment success: redirect to success page
+            window.location.href = "{% url 'payment_success' %}";
+        },
+        "theme": { "color": "#3399cc" }
+    };
+    var rzp1 = new Razorpay(options);
+    rzp1.open();
+}
+</script> -->
+<div class="mt-4">
+  <form method="post" id="dummy-payment-form">
+      {% csrf_token %}
+      <button type="submit" class="btn btn-success">Pay Now (Demo)</button>
+  </form>
+  <a href="{% url 'cart_page' %}" class="btn btn-outline-secondary ms-2">Back to Cart</a>
+</div>
+
+<script>
+document.getElementById('rzp-button').onclick = async function(e) {
+    e.preventDefault();
+
+    // Instead of calling Razorpay, just simulate success
+    alert("Payment successful! (Demo mode)");
+    window.location.href = "{% url 'payment_success' %}";
+}
+
+
+</script>

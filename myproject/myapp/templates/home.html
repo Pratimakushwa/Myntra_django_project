@@ -1,0 +1,190 @@
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+
+{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/home.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<div id="heroCarousel" class="carousel slide mt-3"
+     data-bs-ride="carousel"
+     data-bs-interval="4000">
+
+  <!-- indicators -->
+  <div class="carousel-indicators">
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- SLIDE 1 -->
+    <div class="carousel-item active">
+  <a href="/home/collection/floral-curtains/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769686017/HPW_-_Floral_Curtains_ofciwx.webp"
+         class="men-banner">
+  </a>
+</div>
+
+<!-- SLIDE 2 -->
+<div class="carousel-item">
+  <a href="/home/collection/printed-geometric-sheets/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769686022/HPW_-_Printed_Geometric_Sheets_qwzu00.webp"
+         class="men-banner">
+  </a>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="carousel-item">
+  <a href="/home/collection/velvets-satins/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769686032/HPW_-_Velvets_Satins_pketxg.webp"
+         class="men-banner">
+  </a>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="carousel-item">
+  <a href="/home/collection/sheer-curtains/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769686047/HPW_-_Sheer_Curtains_ur4jcg.webp"
+         class="men-banner">
+  </a>
+</div>
+
+
+  </div>
+
+  <!-- arrows -->
+  <button class="carousel-control-prev" type="button"
+          data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button"
+          data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<div class="brands">
+
+<img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1770014918/Strip_1_xn38wb.avif" class="custom-img">
+</div>
+<section class="four-collection-section">
+  <h2 class="four-title">Collections To Covet</h2>
+  <p class="four-subtitle">Handpicked Highlights For You</p>
+
+  <div class="four-slider-wrapper">
+    <button class="four-btn left" onclick="fourPrev()">&#10094;</button>
+
+    <div class="four-slider-window">
+      <div class="four-slider-track" id="fourSlider">
+
+       <div class="four-card"> 
+  <a href="/home/collection/festive-ambience/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769688103/Highlights_-_Festive_Ambience_dagb3n.webp" alt="">
+  </a>
+</div>
+
+<div class="four-card"> 
+  <a href="/home/collection/scandi-serenity/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769688111/Highlights_-_Scandi_Serenity_dfl9ly.webp" alt="">
+  </a>
+</div>
+
+<div class="four-card">
+  <a href="/home/collection/heritage-retreat-1/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769688120/Highlights_-_Heritage_Retreat-1_oezmik.webp" alt="">
+  </a>
+</div>
+
+<div class="four-card">        
+  <a href="/home/collection/heritage-retreat/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769688130/Highlights_-_Heritage_Retreat_ph5n6i.webp" alt="">
+  </a>
+</div>
+
+<div class="four-card">  
+  <a href="/home/collection/boho-bliss/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769688138/Highlights_-_Boho_Bliss_o0hap6.webp" alt="">
+  </a>
+</div>
+
+       
+
+      </div>
+    </div>
+
+    <button class="four-btn right" onclick="fourNext()">&#10095;</button>
+  </div>
+</section>
+
+<h2 class="headss">Get The Look</h2>
+<p class="subheadss">Styled To Match Your Mood</p>
+
+<div class="slider-mainss">
+
+  <button class="btnss_left">&#10094;</button>
+
+  <div class="slider-viewss">
+    <div class="slider-liness">
+
+      <!-- CARD 1 -->
+<!-- CARD 1 -->
+<div class="cardss">
+  <a href="/home/collection/luxe-living-room/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769759863/Shop_By_Category_-_Luxe_Living_Room_klc3ga.webp" alt="">
+  </a>
+</div>
+
+<!-- CARD 2 -->
+<div class="cardss">
+  <a href="/home/collection/tranquil-bathrooms/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769759873/Shop_By_Category_-_Tranquil_Bathrooms_lbozrs.webp" alt="">
+  </a>
+</div>
+
+<!-- CARD 3 -->
+<div class="cardss">
+  <a href="/home/collection/playtime-paradise/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769759892/Shop_By_Category_-_Playtime_Paradise_j0bxae.webp" alt="">
+  </a>
+</div>
+
+<!-- CARD 4 -->
+<div class="cardss">
+  <a href="/home/collection/flora-nest/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769760082/Shop_By_Category_-_Flora_Nest_ifsxbn.webp" alt="">
+  </a>
+</div>
+
+<!-- CARD 5 -->
+<div class="cardss">
+  <a href="/home/collection/delightful-dining/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769760139/Shop_By_Category_-_Delightful_Dining_d7bmqs.webp" alt="">
+  </a>
+</div>
+
+
+    </div>
+  </div>
+
+  <button class="btnss_right">&#10095;</button>
+
+</div>
+
+{% block js %}
+<script src="{% static 'js/home.js' %}"></script>
+{% endblock js %}
+
+
+
+
+{% endblock %}  

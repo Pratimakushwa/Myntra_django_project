@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+{% block title %}<title>View Query</title>{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="card shadow">
+    <div class="card-header bg-dark text-white">
+      <h5>Query by {{ query.user.name }}</h5>
+    </div>
+    <div class="card-body">
+      <p><strong>Email:</strong> {{ query.user.email }}</p>
+      <p><strong>Message:</strong> {{ query.message }}</p>
+      <a href="{% url 'admin_queries' %}" class="btn btn-secondary mt-3">Back to Queries</a>
+    </div>
+  </div>
+</div>
+{% endblock %}

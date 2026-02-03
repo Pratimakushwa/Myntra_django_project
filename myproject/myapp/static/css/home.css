@@ -1,0 +1,222 @@
+
+.carousel-item {
+  transition: transform 0.8s ease-in-out;
+}
+.brands{
+  width: 100%;                 
+  padding-top: 30px;
+  padding-bottom: 30px;
+  display: flex;               
+  justify-content: center;     
+  align-items: center;         
+}
+
+.free-shipping-bar {
+  width: 100%;
+  background-color: #ccc9be;
+  text-align: center;
+  padding: 18px ;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #e5e5e5;
+  color: blue;
+  margin-top: 45px;  
+ 
+}
+
+
+
+/* heading home section */
+.headss{
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subheadss{
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+/* slider main */
+.slider-mainss{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* view window */
+.slider-viewss{
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+.slider-liness{
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.cardss{
+  flex: 0 0 50%;   /* 🔥 screen ka aadha = 2 card visible */
+}
+
+
+.cardss img{
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* buttons */
+.btnss_left,
+.btnss_right{
+  border: none;
+  background: #eee;
+  font-size: 24px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.btnss_left:hover,
+.btnss_right:hover{
+  background: #ccc;
+}
+/* home section */
+
+.four-collection-section{
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.four-title{
+  font-size: 32px;
+  margin-bottom: 5px;
+}
+
+.four-subtitle{
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* wrapper */
+.four-slider-wrapper{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+/* window */
+.four-slider-window{
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+/* track */
+.four-slider-track{
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+/* card */
+.four-card{
+  flex: 0 0 25%;   /* 🔥 4 IMAGE VISIBLE */
+}
+
+.four-card img{
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* arrows */
+.four-btn{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 28px;
+  background: #fff;
+  border: none;
+  cursor: pointer;
+  padding: 10px 14px;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  z-index: 10;
+}
+
+.four-btn.left{
+  left: 100px;
+}
+
+.four-btn.right{
+  right:100px;
+}
+
+/* heading */
+.headss{
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subheadss{
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+/* slider main */
+.slider-mainss{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* view window */
+.slider-viewss{
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+}
+
+.slider-liness{
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+.cardss{
+  flex: 0 0 50%;   /* 🔥 screen ka aadha = 2 card visible */
+}
+
+
+.cardss img{
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* buttons */
+.btnss_left,
+.btnss_right{
+  border: none;
+  background: #eee;
+  font-size: 24px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+.btnss_left:hover,
+.btnss_right:hover{
+  background: #ccc;
+}

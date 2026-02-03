@@ -1,0 +1,1009 @@
+
+
+/* fixed navbar overlap fix */
+body{
+  padding-top:75px;
+}
+
+/* navbar base */
+.navbar{
+  height:75px;
+  background:#fff !important;
+  border-bottom:1px solid #eaeaec;
+}
+
+/* brand */
+.navbar-brand{
+  font-weight:700;
+  font-size:22px;
+  letter-spacing:1px;
+  color:#282c3f !important;
+}
+
+/* remove old padding issue */
+#navbarSupportedContent{
+  padding-left:0 !important;
+}
+
+/* center menu */
+.navbar-nav.mx-auto .nav-link{
+  font-weight:600;
+  color:#282c3f !important;
+  margin:0 10px;
+  padding-bottom:6px;
+}
+
+/* hover underline */
+.navbar-nav.mx-auto .nav-link:hover,
+.navbar-nav.mx-auto .nav-link.active{
+  color:#ff3f6c !important;
+  border-bottom:2px solid #ff3f6c;
+}
+
+/* search bar */
+form.d-flex input{
+  background:#f5f5f6;
+  border:none;
+  width:260px;
+  font-size:14px;
+}
+
+form.d-flex input:focus{
+  box-shadow:none;
+  background:#f5f5f6;
+}
+
+/* hide search button */
+form.d-flex button{
+  display:none;
+}
+
+/* icons section */
+.nav-icons{
+  display:flex;
+  gap:24px;
+  align-items:center;
+  margin-left:20px;
+}
+
+.nav-icons a{
+  text-decoration:none;
+  color:#282c3f;
+  text-align:center;
+  font-size:12px;
+}
+
+.nav-icons i{
+  font-size:18px;
+  display:block;
+}
+
+.nav-icons a:hover i{
+  color:#ff3f6c;
+}
+
+
+
+.carousel-indicators button {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: rgb(224, 175, 175);
+}
+
+.carousel-indicators .active {
+    background-color: black;
+}
+.section{
+    padding: 80px;
+    text-align: center;
+}
+
+
+.slider-container {
+  position: relative;
+  padding: 20px;
+}
+
+.slider{
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  /* width: 100%; */
+  flex-wrap: nowrap; /* ensure one row */
+}
+
+.slider::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: 260px;
+  flex-shrink: 0;
+  background: linear-gradient(#fff, #f7c948);
+  border-radius: 20px;
+  padding: 10px;
+  text-align: center;
+}
+
+.card img {
+  height: 250px;
+  width: 200px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+/* Arrow Buttons */
+.nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: white;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  z-index: 10;
+  padding: 10px 14px;
+  border-radius: 50%;
+}
+
+.left { left: 5px; }
+.right { right: 5px; }
+
+.nav-btnn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 9999;
+  background: white;
+  border: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.leftt { left: 5px; }
+.rightt { right: 5px; }
+
+.days{
+  width: 500px;
+  text-align: center;
+}
+
+
+.free-shipping-bar {
+  width: 100%;
+  background-color: #ccc9be;
+  text-align: center;
+  padding: 18px ;
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #e5e5e5;
+  color: blue;
+  margin: 0;          
+  position: relative; 
+  top: 0;   
+}
+.men-banner {
+  width: 100%;
+  height: 420px; /* reduced height for less vertical space */
+  object-fit: cover;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.carousel-item:hover .men-banner {
+  transform: scale(1.02);
+}
+
+.carousel-item {
+  transition: transform 0.8s ease-in-out;
+}
+
+/* responsive adjustments for hero/banner */
+@media (max-width: 1200px) {
+  .men-banner { height: 360px; }
+}
+@media (max-width: 992px) {
+  .men-banner { height: 280px; }
+}
+@media (max-width: 768px) {
+  .men-banner { height: 220px; }
+}
+
+/* Collections/cards spacing tuned */
+.collections-wrapper, .trends-slider, .products-slider {
+  gap: 12px;
+}
+
+/* Reduce large paddings on sections for smaller screens */
+.collections-section, .trends-section, .occasion-section {
+  padding: 30px 0;
+}
+
+@media (max-width: 768px) {
+  .collections-section, .trends-section, .occasion-section {
+    padding: 18px 0;
+  }
+}
+/* ===== HERO CAROUSEL FINAL FIX (MEN / WOMEN / KIDS) ===== */
+
+.hero-banner{
+  width: 100%;
+  height: 560px;
+  object-fit: cover;
+  display: block;
+}
+
+/* mobile */
+@media(max-width:768px){
+  .hero-banner{
+    height: 420px;
+  }
+}
+
+
+/* Make collection cards responsive */
+.collection-card img, .trend-card img, .brand-card-custom img {
+  width: 100%;
+  height: 160px;
+  /* object-fit: cover; */
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .collection-card img, .trend-card img, .brand-card-custom img {
+    height: 120px;
+  }
+}
+
+/* Utility: constrain large images inside hero area */
+.custom-img { max-width: 1100px; height: auto; }
+.brands{
+  width: 100%;                 
+  padding-top: 30px;
+  padding-bottom: 30px;
+  display: flex;               
+  justify-content: center;     
+  align-items: center;         
+}
+
+.custom-img{
+  width: 1400px;               
+  max-width: 100%;             
+  height: auto;
+}
+.trends-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.section-subtitle {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.trends-wrapper {
+  position: relative;
+  overflow: hidden; /* extra cards ko hide karne ke liye */
+}
+
+.trends-slider {
+  display: flex;
+  gap: 30px;
+  padding: 10px;
+  scroll-behavior: smooth;
+  overflow-x: hidden; /* scrollbar hide aur extra cards initially hide */
+}
+
+.trends-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.trend-card {
+  min-width: calc((100% - 60px)/3);
+  flex-shrink: 0;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.trend-card img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;    /* image container me fit rahega */
+  object-position: top; /* top part dikhe, yani muh visible rahe */
+  border-radius: 12px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+
+.trend-card:hover img {
+  transform: scale(1.08);
+  filter: brightness(0.9);
+}
+
+.trend-card h4 {
+  margin-top: 18px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.trend-card p {
+  color: #666;
+  font-size: 15px;
+}
+
+/* arrows */
+.nav-btn {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.nav-btn.left {
+  left: -10px;
+}
+
+.nav-btn.right {
+  right: -10px;
+}
+
+
+/* =========================
+   Collections To Covet
+========================= */
+
+.collections-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.collections-section .section-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.collections-section .section-subtitle {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* Wrapper */
+.collections-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Images Container */
+.collections-slider {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;   /* mobile pe neeche aa jaayengi */
+  max-width: 1200px;
+}
+
+/* Cards */
+.collection-card {
+  width: 220px;
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.collection-card:hover {
+  transform: translateY(-8px);
+}
+
+.collection-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: box-shadow 0.3s ease;
+}
+
+.collection-card:hover img {
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+  .collection-card {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .collection-card {
+    width: 150px;
+  }
+}
+
+/* ===== FROM INDIA WITH PRIDE CUSTOM ===== */
+.india-pride-custom {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.india-pride-custom .section-title-custom {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.india-pride-custom .section-subtitle-custom {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Wrapper for slider */
+.india-pride-custom .collections-wrapper-custom {
+  max-width: 1080px; /* container width for 4 images */
+  margin: auto;
+  position: relative;
+  overflow: hidden; /* hide extra images */
+}
+
+/* Slider */
+.india-pride-custom .collections-slider-custom {
+  display: flex;
+  gap: 20px; /* space between cards */
+  overflow: hidden;
+}
+
+/* Brand cards */
+.india-pride-custom .brand-card-custom {
+  flex: 0 0 calc((100% - 60px) / 4); /* 4 images per row, 3 gaps of 20px */
+  text-align: center;
+}
+
+.india-pride-custom .brand-card-custom img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Arrows */
+
+
+.india-pride-custom .nav-btn-custom {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 10px 14px;
+  z-index: 100;           /* z-index high rakha */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.india-pride-custom .nav-btn-custom.left {
+  left: -15px;    /* viewport ke andar */
+}
+
+.india-pride-custom .nav-btn-custom.right {
+  right: -15px;   /* viewport ke andar */
+}
+
+
+
+
+
+.overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+  color: #fff;
+  text-align: left;
+}
+
+.overlay h3 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+
+.overlay p {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+
+.women-trends-section {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.women-section-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.women-section-subtitle {
+  color: #777;
+  margin-bottom: 40px;
+}
+
+.women-trends-wrapper {
+  position: relative;
+  overflow: hidden;
+}
+
+.women-trends-slider {
+  display: flex;
+  gap: 30px;
+  padding: 10px;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+.women-trends-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.women-trend-card {
+  min-width: calc((100% - 60px)/3);
+  flex-shrink: 0;
+  text-align: center;
+}
+
+.women-trend-card img {
+  width: 500px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* .women-trend-card h4 {
+  margin-top: 18px;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.women-trend-card p {
+  color: #666;
+  font-size: 15px;
+} */
+
+/* arrows */
+.women-nav-btn {
+  position: absolute;
+  top: 45%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 10px 15px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  z-index: 10;
+}
+
+.women-nav-btn.left {
+  left: -10px;
+}
+
+.women-nav-btn.right {
+  right: -10px;
+}
+
+
+
+.women-collections-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.women-collections-section .women-section-title {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.women-collections-section .women-section-subtitle {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+/* Wrapper */
+.women-collections-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+/* Images Container */
+.women-collections-slider {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;   /* mobile pe neeche aa jaayengi */
+  max-width: 1200px;
+}
+
+/* Cards */
+.women-collection-card {
+  width: 220px;
+  text-align: center;
+}
+
+.women-collection-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* =========================
+   Responsive
+========================= */
+
+@media (max-width: 768px) {
+  .women-collection-card {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .women-collection-card {
+    width: 150px;
+  }
+}
+.women-india-pride-custom {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.women-india-pride-custom .women-section-title-custom {
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.women-india-pride-custom .women-section-subtitle-custom {
+  color: #777;
+  margin-bottom: 30px;
+}
+
+/* Wrapper for slider */
+.women-india-pride-custom .women-collections-wrapper-custom {
+  max-width: 1080px; /* container width for 4 images */
+  margin: auto;
+  position: relative;
+  overflow: hidden; /* hide extra images */
+}
+
+/* Slider */
+.women-india-pride-custom .women-collections-slider-custom {
+  display: flex;
+  gap: 20px; /* space between cards */
+  overflow: hidden;
+}
+
+/* Brand cards */
+.women-india-pride-custom .women-brand-card-custom {
+  flex: 0 0 calc((100% - 60px) / 4); /* 4 images per row, 3 gaps of 20px */
+  text-align: center;
+}
+
+.women-india-pride-custom .women-brand-card-custom img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+}
+
+/* Arrows */
+.women-india-pride-custom .women-nav-btn-custom {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: #fff;
+  border: none;
+  font-size: 28px;
+  cursor: pointer;
+  padding: 10px 14px;
+  z-index: 100;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.women-india-pride-custom .women-nav-btn-custom.left {
+  left: -15px;
+}
+
+.women-india-pride-custom .women-nav-btn-custom.right {
+  right: -15px;
+}
+
+/* kid section */
+.tor-section {
+    padding: 50px 70px;
+    font-family: Arial, sans-serif;
+}
+
+.tor-heading {
+  align-items: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.tor-subtitle {
+  align-items: center;
+    color: gray;
+    margin-bottom: 30px;
+}
+
+.tor-card-wrapper {
+    display: flex;
+    gap: 10px;
+}
+
+.tor-card {
+    border-radius: 8px;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.tor-img {
+    width: 100%;
+    object-fit: cover;
+}
+
+.tor-title {
+  align-items: center;
+  
+    padding: 15px;
+    font-size: 18px;
+}
+
+
+/* kids */
+.title{
+  font-size: 32px;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle{
+  text-align: center;
+  color: gray;
+  margin-bottom: 30px;
+}
+
+/* slider main */
+.carousel-wrappersss{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* view window */
+.carousel-windoww{
+  width: 100%;
+  max-width: 1200px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* track */
+.carousel-tracksss{
+  display: flex;
+  transition: transform 0.4s ease;
+}
+
+/* item */
+.carousel-itsss{
+  flex: 0 0 50%;   /* 🔥 2 image ek sath */
+  display: flex;
+  justify-content: center;
+}
+
+/* image */
+.carousel-itsss img{
+  width: 100%;
+  height: 550px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* arrows */
+.nav-butt{
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  background: #eee;
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  padding: 10px 15px;
+  z-index: 10;
+}
+
+.prev-btn{
+  left: -4px;
+}
+
+.next-btn{
+  right: -4px;
+}
+
+.nav-butt:hover{
+  background: #ccc;
+}
+
+/* ===== FIXED IMAGE FORMAT ===== */
+
+/* Product Card Images - Fixed Aspect Ratio */
+.product-card img,
+.card-img-top {
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+  background-color: #f5f5f5;
+}
+
+/* Product Detail Image */
+.product-image img {
+  aspect-ratio: 3/4;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* Thumbnail Images */
+.thumb-img {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* Carousel Images */
+/* .carousel-item img,
+.men-banner,
+.women-banner {
+  aspect-ratio: 16/9;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+} */
+
+/* Trend Card Images */
+.trend-card img,
+.women-trend-card img {
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* Collection Card Images */
+.collection-card img,
+.women-collection-card img,
+.brand-card-custom img,
+.women-brand-card-custom img {
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* Occasion Section Images */
+.occasion-card img {
+  aspect-ratio: 3/2;
+  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+/* General Image Optimization */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+/* ===== LANDING PAGE LAST SECTIONS FIX ===== */
+
+/* outer container */
+.slider-containers {
+  max-width: 1200px;
+  margin: 0 auto 50px;
+  padding: 0 15px;
+}
+
+/* cards row */
+.sliders {
+  display: flex;
+  gap: 24px;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;   /* 🔥 mobile pe neeche aa jaye */
+}
+
+/* individual card */
+.cards {
+  width: 220px;
+  text-align: center;
+  background: #fff;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cards:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 22px rgba(0,0,0,0.15);
+}
+
+/* image */
+.cards img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  display: block;
+}
+
+/* text */
+.cards h5 {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 12px 0 5px;
+}
+
+.cards p {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* button */
+.cards a.btn {
+  margin-bottom: 14px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .cards {
+    width: 180px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cards {
+    width: 150px;
+  }
+}

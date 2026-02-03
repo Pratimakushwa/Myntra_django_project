@@ -1,0 +1,170 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}More To Grab{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<!-- ================= HERO CAROUSEL ================= -->
+<div id="heroCarousel" class="carousel slide mt-3" data-bs-ride="carousel" data-bs-interval="4000">
+  <div class="carousel-indicators">
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="{% static 'images/Travel.webp' %}" class="men-banner">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/unnamed.webp' %}" class="men-banner">
+    </div>
+    <div class="carousel-item">
+      <img src="{% static 'images/Women.webp' %}" class="men-banner">
+    </div>
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- ================= BRANDS IMAGE ================= -->
+<div class="brands my-5 text-center">
+  <img src="{% static 'images/Day.avif' %}" class="custom-img" alt="Brands">
+</div>
+
+<!-- ================= FEATURED STYLES ================= -->
+<section class="trends-section my-5">
+  <h2 class="section-title">Featured Styles</h2>
+  <p class="section-subtitle">Curated Collections For You</p>
+
+  <div class="trends-wrapper position-relative">
+    <button class="nav-btn left" onclick="trendsSlideLeft()">&#10094;</button>
+
+    <div class="trends-slider d-flex gap-3" id="trendsSlider">
+      <div class="trend-card">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410283/Trends_-_OversizedGraphicTees_zct3u1.webp" alt="">
+      </div>
+      <div class="trend-card">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410326/Trends_-_Relaxed_Cargos_2_vmbxzx.webp" alt="">
+      </div>
+      <div class="trend-card">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410351/Trends_-_SequinnedKurtas_j5pnbr.webp" alt="">
+      </div>
+      <div class="trend-card">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410386/Trends_-_TexturedShirts_zln7ew.webp" alt="">
+      </div>
+      <div class="trend-card">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410423/Trends_-Striped_Shirts_mtmwjm.webp" alt="">
+      </div>
+    </div>
+
+    <button class="nav-btn right" onclick="trendsSlideRight()">&#10095;</button>
+  </div>
+</section>
+
+<!-- ================= CURATED COLLECTIONS ================= -->
+<section class="collections-section my-5">
+  <h2 class="section-title">Collections To Covet</h2>
+  <p class="section-subtitle">Handpicked Highlights</p>
+
+  <div class="collections-wrapper d-flex gap-3">
+    <div class="collection-card">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411958/Highlights_-_Resort_Ready_wel1xm.webp" alt="">
+    </div>
+    <div class="collection-card">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411922/Highlights_-_SequinKurtas_xzfo2g.webp" alt="">
+    </div>
+    <div class="collection-card">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411725/Highlights_-_WorkwearFits_qwdyut.webp" alt="">
+    </div>
+    <div class="collection-card">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411622/Highlights_-_GroomsmenEdit_oo955g.webp" alt="">
+    </div>
+    <div class="collection-card">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411549/Highlights_-_GrandFestive_33570eeb-6341-40c0-a928-5ce10c546408_k93hig.webp" alt="">
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOP PICKS BRANDS ================= -->
+<section class="collections-section india-pride-custom my-5">
+  <h2 class="section-title-custom">Top Picks From Brands</h2>
+  <p class="section-subtitle-custom">Best Sellers & Favorites</p>
+
+  <div class="collections-wrapper-custom position-relative">
+    <button class="nav-btn-custom left" onclick="collectionLeftCustom('collectionSliderCustom')">&#10094;</button>
+
+    <div class="collections-slider-custom d-flex gap-3" id="collectionSliderCustom">
+      <div class="brand-card-custom">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446809/Top_Indian_Brands_-_Jompers_fjqh9z.webp" alt="">
+      </div>
+      <div class="brand-card-custom">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446834/Top_Indian_Brands_-_Monte_Carlo_84891b95-2fd8-4fb5-b243-ecca636f01d9_bidfwl.webp" alt="">
+      </div>
+      <div class="brand-card-custom">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446848/Mr_bowerbird_Desktop_ylupq3.webp" alt="">
+      </div>
+      <div class="brand-card-custom">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446880/Top_Indian_Brands_-_RareRabbit_evoks2.webp" alt="">
+      </div>
+      <div class="brand-card-custom">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446913/See_Designs_Desktop_ityb6b.webp" alt="">
+      </div>
+    </div>
+
+    <button class="nav-btn-custom right" onclick="collectionRightCustom('collectionSliderCustom')">&#10095;</button>
+  </div>
+</section>
+
+<!-- ================= OCCASIONS ================= -->
+<section class="occasion-section my-5">
+  <h2>Occasions & Moments</h2>
+  <p class="subtitle">Perfect For Every Moment</p>
+
+  <div class="occasion-grid d-flex flex-wrap gap-3">
+    <div class="occasion-card position-relative">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768447252/OccasionReady_Cocktail_Hour_e9f40446-7524-42d7-bbc2-52d190d070bc_j0wtet.webp" alt="">
+      <div class="overlay position-absolute">
+        <h3>Wedding Season</h3>
+        <p>Celebrate In Style</p>
+      </div>
+    </div>
+    <div class="occasion-card position-relative">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768447270/OccasionReady_festive_charm_web_y5ze1d.webp" alt="">
+      <div class="overlay position-absolute">
+        <h3>Festival Vibes</h3>
+        <p>Traditional & Modern Fusion</p>
+      </div>
+    </div>
+    <div class="occasion-card position-relative">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768447288/OccasionReady_The_Office_Edit_mjnaur.webp" alt="">
+      <div class="overlay position-absolute">
+        <h3>Date Night</h3>
+        <p>Look Your Best</p>
+      </div>
+    </div>
+    <div class="occasion-card position-relative">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768447322/OccasionReady_Weekend_mode_web_sixibr.webp" alt="">
+      <div class="overlay position-absolute">
+        <h3>Weekend Plans</h3>
+        <p>Casual Comfort Meets Style</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+{% endblock content %}
+
+{% block js %}
+<script src="{% static 'js/trends-slider.js' %}"></script>
+{% endblock js %}

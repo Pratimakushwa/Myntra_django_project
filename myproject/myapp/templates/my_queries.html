@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}<title>My Queries</title>{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <h3 class="mb-4 text-center">My Queries</h3>
+
+  <table class="table table-bordered table-hover shadow">
+    <thead class="table-dark">
+      <tr>
+        <th>#</th>
+        <th>Query</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for q in queries %}
+      <tr>
+        <td>{{ forloop.counter }}</td>
+        <td>{{ q.query_text }}</td>
+        <td>
+          <a href="{% url 'edit_query' q.id %}" class="btn btn-sm btn-warning">Edit</a>
+          <a href="{% url 'delete_query' q.id %}" class="btn btn-sm btn-danger"
+             onclick="return confirm('Delete this query?')">Delete</a>
+        </td>
+      </tr>
+      {% empty %}
+      <tr>
+        <td colspan="3" class="text-center">No queries found</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

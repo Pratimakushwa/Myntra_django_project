@@ -1,0 +1,198 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+
+{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock css %}
+{% block content %}
+
+<!-- ================= HERO CAROUSEL ================= -->
+<div id="heroCarousel" class="carousel slide mt-3" data-bs-ride="carousel" data-bs-interval="4000">
+
+  <div class="carousel-indicators">
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+ <div class="carousel-inner">
+
+  <div class="carousel-item active">
+      <a href="/home/collection/hyper-utility-fits/">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409865/HPW_-_Hyper_Utility_Fits_bmqhh1.webp"
+           class="hero-banner">
+      </a>
+  </div>
+
+  <div class="carousel-item">
+      <a href="/home/collection/indie-shirts/">
+      <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409942/HPW_-_Indie_Shirts_4b2e5f56-f646-4789-a407-cc7b5a552a52_y7p0wv.webp"
+           class="hero-banner">
+      </a>
+  </div>
+
+ <div class="carousel-item">
+    <a href="/home/collection/earthy-toned-jackets/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409989/HPW_-_Earthy_Toned_Jackets_madg0l.webp"
+         class="hero-banner">
+    </a>
+</div>
+
+
+</div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<!-- ================= BRANDS IMAGE ================= -->
+<div class="brands">
+
+<img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1770014918/Strip_1_xn38wb.avif" class="custom-img">
+</div>
+
+<!-- ================= TRENDS ON THE RADAR ================= -->
+<section class="trends-section my-5">
+  <h2 class="section-title">Trends On The Radar</h2>
+  <p class="section-subtitle">Catch The Latest Buzz</p>
+
+  <div class="trends-wrapper position-relative">
+
+    <button class="nav-btn left" onclick="trendsSlideLeft()">&#10094;</button>
+
+    <div class="trends-slider d-flex gap-3" id="trendsSlider">
+   <div class="trend-card">
+    <a href="/home/collection/oversized-tees/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410283/Trends_-_OversizedGraphicTees_zct3u1.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/relaxed-cargos/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410326/Trends_-_Relaxed_Cargos_2_vmbxzx.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/sequinned-kurtas/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410351/Trends_-_SequinnedKurtas_j5pnbr.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/textured-shirts/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410386/Trends_-_TexturedShirts_zln7ew.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/striped-shirts/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768410423/Trends_-Striped_Shirts_mtmwjm.webp" alt="">
+    </a>
+</div>
+
+
+    <button class="nav-btn right" onclick="trendsSlideRight()">&#10095;</button>
+  </div>
+</section>
+
+
+
+<!-- ================= COLLECTIONS TO COVET ================= -->
+<section class="collections-section my-5">
+  <h2 class="section-title">Collections To Covet</h2>
+  <p class="section-subtitle">Handpicked Highlights For You</p>
+
+  <div class="collections-wrapper d-flex gap-3">
+  <div class="collection-card">
+    <a href="/home/collection/resort-ready/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411958/Highlights_-_Resort_Ready_wel1xm.webp" alt="Resort Ready">
+    </a>
+</div>
+
+<div class="collection-card">
+    <a href="/home/collection/sequin-kurtas/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411922/Highlights_-_SequinKurtas_xzfo2g.webp" alt="Sequin Kurtas">
+    </a>
+</div>
+
+<div class="collection-card">
+    <a href="/home/collection/workwear-fits/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411725/Highlights_-_WorkwearFits_qwdyut.webp" alt="Workwear Fits">
+    </a>
+</div>
+
+<div class="collection-card">
+    <a href="/home/collection/groomsmen-edit/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411622/Highlights_-_GroomsmenEdit_oo955g.webp" alt="Groomsmen Edit">
+    </a>
+</div>
+
+<div class="collection-card">
+    <a href="/home/collection/grand-festive/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768411549/Highlights_-_GrandFestive_33570eeb-6341-40c0-a928-5ce10c546408_k93hig.webp" alt="Grand Festive">
+    </a>
+</div>
+
+</section>
+
+<!-- ================= FROM INDIA WITH PRIDE ================= -->
+<section class="collections-section india-pride-custom my-5">
+  <h2 class="section-title-custom">From India, With Pride</h2>
+  <p class="section-subtitle-custom">Heritage Meets Global Edge</p>
+
+  <div class="collections-wrapper-custom position-relative">
+    <button class="nav-btn-custom left" onclick="collectionLeftCustom('collectionSliderCustom')">&#10094;</button>
+
+    <div class="collections-slider-custom d-flex gap-3" id="collectionSliderCustom"><div class="brand-card-custom">
+    <a href="/home/collection/jompers/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446809/Top_Indian_Brands_-_Jompers_fjqh9z.webp" alt="Jompers">
+    </a>
+</div>
+
+<div class="brand-card-custom">
+    <a href="/home/collection/monte-carlo/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446834/Top_Indian_Brands_-_Monte_Carlo_84891b95-2fd8-4fb5-b243-ecca636f01d9_bidfwl.webp" alt="Monte Carlo">
+    </a>
+</div>
+
+<div class="brand-card-custom">
+    <a href="/home/collection/mr-bowerbird/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446848/Mr_bowerbird_Desktop_ylupq3.webp" alt="Mr Bowerbird">
+    </a>
+</div>
+
+<div class="brand-card-custom">
+    <a href="/home/collection/rare-rabbit/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446880/Top_Indian_Brands_-_RareRabbit_evoks2.webp" alt="Rare Rabbit">
+    </a>
+</div>
+
+<div class="brand-card-custom">
+    <a href="/home/collection/see-designs/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768446913/See_Designs_Desktop_ityb6b.webp" alt="See Designs">
+    </a>
+</div>
+
+    </div>
+
+    <button class="nav-btn-custom right" onclick="collectionRightCustom('collectionSliderCustom')">&#10095;</button>
+  </div>
+</section>
+
+<!-- ================= OCCASION SECTION ================= -->
+
+
+{% endblock content %}
+
+{% block js %}
+<script src="{% static 'js/trends-slider.js' %}"></script>
+{% endblock js %}

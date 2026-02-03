@@ -1,0 +1,175 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<!-- ================= HERO CAROUSEL (STATIC) ================= -->
+<div id="heroCarousel" class="carousel slide mt-3" data-bs-ride="carousel" data-bs-interval="4000">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+       <a href="/home/collection/cool-casual/">
+       <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768407249/HPW_-_Cartoon_Edit_1_nhye7d.webp" class="hero-bannerr">
+       </a>
+    </div>
+    <div class="carousel-item">
+        <a href="/home/collection/ethnic-wear/">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768407267/HPW_-_Floral_Fantacy_fxy1n3.webp" class="hero-banner">
+        </a>
+    </div>
+    <div class="carousel-item">
+     <a href="/home/collection/playful-dresses/">
+     <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768407283/HPW_-_Cotton_Lehengas_c4l2gy.webp" class="hero-banner">
+     </a>
+    </div>
+  </div>
+</div>
+<div class="brands">
+
+<img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1770014918/Strip_1_xn38wb.avif" class="custom-img">
+</div>
+<!-- ================= COLLECTIONS TO COVET (CLICKABLE STATIC IMAGES) ================= -->
+<section class="women-collections-section">
+  <h2 class="women-section-title">Collections To Covet</h2>
+  <p class="women-section-subtitle">Handpicked Highlights For You</p>
+
+  <div class="women-collections-wrapper">
+    <div class="women-collections-slider" id="womenCollectionSlider1">
+
+      <!-- Collection 1 -->
+      <div class="women-collection-card">
+          <a href="/home/collection/playful-dresses/">
+          <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408167/Highlights_-_Playful_Dresses_uiy2wv.webp" alt="">
+          </a>
+      </div>
+
+      <!-- Collection 2 -->
+      <div class="women-collection-card">
+          <a href="/home/collection/mini-explorer/">
+          <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408182/Highlights_-_Mini_Explorer_myrzal.webp" alt="">
+          </a>
+      </div>
+
+      <!-- Collection 3 -->
+      <div class="women-collection-card">
+          <a href="/home/collection/ethnic-fun/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408197/Highlights_-_Ethnic_Fun_qptj6q.webp">
+          </a>
+      </div>
+
+      <!-- Collection 4 -->
+      <div class="women-collection-card">
+          <a href="/home/collection/ethnic-wear/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408213/Highlights_-_Ethnic_Wear_as6qhx.webp">
+          </a>
+      </div>
+
+      <!-- Collection 5 -->
+      <div class="women-collection-card">
+          <a href="/home/collection/cool-casual/">
+          <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408229/Highlights_-_Cool_Casual_web_rqsseu.webp" alt="">
+          </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ================= INDIA PRIDE (STATIC) ================= -->
+<section class="women-collections-section">
+  <h2 class="women-section-title">From India, With Pride</h2>
+  <p class="women-section-subtitle">Heritage Meets Global Edge</p>
+
+  <div class="women-collections-wrapper">
+    <div class="women-collections-slider" id="womenCollectionSlider2">
+
+      <!-- PSPEACHES -->
+      <div class="women-collection-card">
+          <a href="/home/collection/pspeaches/">
+          <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408547/Top_Indian_Brands_-_PSPEACHES_diz0zn.webp">
+          </a>
+      </div>
+
+      <!-- CUTIEKINS -->
+      <div class="women-collection-card">
+          <a href="/home/collection/cutiekins/">
+          <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408418/Top_Indian_Brands_-_Cutiekins_rgaowf.webp">
+          </a>
+      </div>
+
+      <!-- MOM'S LOVE -->
+      <div class="women-collection-card">
+          <a href="/home/collection/momslove/">
+          <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408505/Top_Indian_Brands_-_MomsLove_qfvxrx.webp">
+          </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ================= TRENDS (STATIC) ================= -->
+<section class="tor-section">
+  <h2 class="tor-heading">Trends On The Radar</h2>
+  <p class="tor-subtitle">Catch The Latest Buzz</p>
+
+  <div class="tor-card-wrapper">
+    <div class="tor-card">
+      <a href="/home/collection/playful-dresses/">
+      <img class="tor-img" src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408954/Trends_-_Vibrant_Shararas_xc0zpl.webp" alt="">
+      </a>
+    </div>
+    <div class="tor-card">
+      <a href="/home/collection/ethnic-fun/">
+      <img class="tor-img" src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768408978/Trends_-_Indie_Printed_Kurtas_qdkt2k.webp" alt="">
+      </a>
+    </div>
+    <div class="tor-card">
+      <a href="/home/collection/ethnic-wear/">
+      <img class="tor-img" src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409016/Trends_-_Floral_Kurta_Sets_ftld28.webp" alt="">
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= GET THE LOOK (STATIC) ================= -->
+<h2 class="title">Get The Look</h2>
+<p class="subtitle">Styles To Match Your Mood</p>
+
+<div class="carousel-wrappersss">
+  <div class="carousel-windoww">
+    <button class="nav-butt prev-btn" onclick="goPrev()">&#10094;</button>
+
+    <div class="carousel-tracksss" id="carouselTracks">
+      <div class="carousel-itsss">
+      <a href="/home/collection/ethnic-wear/">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409625/Shop_By_Category_FushionFables_cu7xq8.webp" alt="">
+      </a>
+      </div>
+      <div class="carousel-itsss">
+      <a href="/home/collection/ethnic-fun/">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409657/Shop_By_Category-Birthday_Specials_kmc1r1.webp" alt="">
+      </a>
+      </div>
+      <div class="carousel-itsss">
+      <a href="/home/collection/cool-casual/">
+       <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1768409693/Shop_By_Category-Mini_Vacay_Diaries_ebxv38.webp" alt="">
+      </a>
+      </div>
+    </div>
+
+    <button class="nav-butt next-btn" onclick="goNext()">&#10095;</button>
+  </div>
+</div>
+
+{% endblock content %}
+
+{% block js %}
+<script src="{% static 'js/kids.js' %}"></script>
+{% endblock js %}

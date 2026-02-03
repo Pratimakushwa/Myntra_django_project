@@ -1,0 +1,214 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+<title>Landing Page</title>
+{% endblock title %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<!-- ================= Hero Carousel ================= -->
+<div id="myCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+
+  <div class="carousel-indicators">
+    {% if hero_slides %}
+      {% for slide in hero_slides %}
+        <button type="button"
+                data-bs-target="#myCarousel"
+                data-bs-slide-to="{{ forloop.counter0 }}"
+                class="{% if forloop.first %}active{% endif %}">
+        </button>
+      {% endfor %}
+    {% else %}
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
+    {% endif %}
+  </div>
+
+  <div class="carousel-inner">
+    {% if hero_slides %}
+      {% for slide in hero_slides %}
+        <div class="carousel-item {% if forloop.first %}active{% endif %}">
+          <img src="{{ slide.image.url }}" class="d-block w-100" alt="{{ slide.title }}">
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="carousel-item active">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769774105/Travel_Desktop___REFRESH_1_sni9e9.png" class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769774112/unnamed_2_1_ep07m7.webp" class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769774116/kids_d_fcrzos.webp" class="d-block w-100">
+      </div>
+      <div class="carousel-item">
+        <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769774122/Get_fit_Desktop___Min._50_poarbw.webp" class="d-block w-100">
+      </div>
+    {% endif %}
+  </div>
+
+  <button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+</div>
+
+<div class="brands">
+
+<img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1770014918/Strip_1_xn38wb.avif" class="custom-img">
+</div>
+
+<!-- ================= Grab Before It's Over ================= -->
+<h2 class="text-center my-4">Grab Before It's Over</h2>
+<div class="slider-container">
+
+  <div class="slider" id="slider">
+        {% if grab_products %}
+      {% for product in grab_products %}
+        <div class="card">
+          <img src="{{ product.image_url }}" alt="{{ product.title }}">
+          <h4>{{ product.title }}</h4>
+          <p>₹{{ product.price }}</p>
+          <a href="{% url 'product_detail' product.id %}" class="btn btn-sm btn-primary">View</a>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="card">
+<a href="/home/collection/v-day-charm/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769769741/V-Day_Charm_rcvxk8.webp" alt="V Day Charm">
+  </a>
+</div>
+
+<div class="card">
+  <a href="/home/collection/coffee-date/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769769751/Coffee_Date-1_dhbref.webp" alt="Coffee Date">
+  </a>
+</div>
+
+<div class="card">
+  <a href="/home/collection/gifts-for-her/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769769760/Gifts_For_Her_mmaqx2.webp" alt="Gifts For Her">
+  </a>
+</div>
+
+<div class="card">
+  <a href="/home/collection/gifts-for-him/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769769770/Gifts_For_Him_x6kioh.webp" alt="Gifts For Him">
+  </a>
+</div>
+
+<div class="card">
+  <a href="/home/collection/date-night/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769770196/Date-Night-1_ozibqd.webp" alt="Date Night">
+  </a>
+</div>
+
+    {% endif %}
+  </div>
+
+</div>
+
+<!-- ================= Travel Edits ================= -->
+<h2 class="text-center my-2">Travel Edits</h2>
+<p class="text-center text-muted mb-4">Adventure awaits</p>
+
+<div class="slider-containers" id="sliderContainer">
+
+  <div class="sliders">
+    {% if travel_products %}
+      {% for product in travel_products %}
+        <div class="cards">
+          <img src="{{ product.image_url }}" alt="{{ product.title }}">
+          <h5>{{ product.title }}</h5>
+          <p>₹{{ product.price }}</p>
+          <a href="{% url 'product_detail' product.id %}" class="btn btn-sm btn-primary">View</a>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="cards">
+  <a href="/home/collection/resort-retreat/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769772325/Resort_Retreat_3_awll1n.webp" alt="Resort Retreat">
+  </a>
+</div>
+
+<div class="cards">
+  <a href="/home/collection/beach-bash/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769772339/Beach_Bash_Min._20_1_kzugf7.webp" alt="Beach Bash">
+  </a>
+</div>
+
+<div class="cards">
+  <a href="/home/collection/city-explorer/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769772353/City_Explorer_Min._20_1_ukpgjc.webp" alt="City Explorer">
+  </a>
+</div>
+
+<div class="cards">
+  <a href="/home/collection/mountain-getaway/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769772365/Mountain_Getaway_1_hiegsr.webp" alt="Mountain Getaway">
+  </a>
+</div>
+
+    {% endif %}
+  </div>
+
+</div>
+
+<!-- ================= More Products ================= -->
+<h2 class="text-center my-4">More To Grab</h2>
+
+<div class="slider-containers">
+
+  <div class="sliders">
+    {% if more_products %}
+      {% for product in more_products %}
+        <div class="cards">
+          <img src="{{ product.image_url }}" alt="{{ product.title }}">
+          <h5>{{ product.title }}</h5>
+          <p>₹{{ product.price }}</p>
+          <a href="{% url 'product_detail' product.id %}" class="btn btn-sm btn-primary">View</a>
+        </div>
+      {% endfor %}
+    {% else %}
+      <div class="cards">
+  <a href="/home/collection/haldi/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769773785/Haldi_-_Unisex_Min._20_Off_1_r2um0i.webp" alt="Haldi Collection">
+  </a>
+</div>
+
+<div class="cards">
+  <a href="/home/collection/mehendi/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769773795/Mehendi_-_Unisex_Min._20_Off_1_kjb79p.webp" alt="Mehendi Collection">
+  </a>
+</div>
+
+<div class="cards">
+  <a href="/home/collection/reception/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769773805/Reception_-_Unisex_Min._20_Off_fpq6v6.webp" alt="Reception Collection">
+  </a>
+</div>
+
+<div class="cards">
+  <a href="/home/collection/wedding-gifts/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769773815/Wedding_Girfts_Min._20_Off_xgsgmx.webp" alt="Wedding Gifts Collection">
+  </a>
+</div>
+
+    {% endif %}
+  </div>
+
+</div>
+
+{% endblock content %}
+
+{% block js %}
+<!-- <script src="{% static 'js/slider.js' %}"></script> -->
+{% endblock js %}

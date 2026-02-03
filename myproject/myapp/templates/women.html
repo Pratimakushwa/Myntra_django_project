@@ -1,0 +1,245 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+
+{% endblock %}
+
+{% block css %}
+<link rel="stylesheet" href="{% static 'css/style.css' %}">
+{% endblock css %}
+
+{% block content %}
+
+<div id="heroCarousel" class="carousel slide mt-3"
+     data-bs-ride="carousel"
+     data-bs-interval="4000">
+
+  <!-- indicators -->
+  <div class="carousel-indicators">
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+  </div>
+
+  <div class="carousel-inner">
+
+    <!-- SLIDE 1 -->
+  <div class="carousel-item active">
+    <a href="/home/collection/statement-sleeves/">
+    <img 
+      src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769260790/HPW_-_Statement_Sleeves_rpipku.webp"class="hero-banner"
+      alt="Women Dresses"
+    >
+    </a>
+  </div>
+
+    <!-- SLIDE 2 -->
+   <div class="carousel-item">
+    <a href="/home/collection/jewel-toned-ensembles/">
+    <img 
+      src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769260805/HPW_-_Jewel-Toned_Ensembles_1fd93669-4c57-4699-bcfa-7f3e22c0d118_uqrije.webp"
+      class="hero-banner"
+      alt="Women Festive Wear"
+    >
+    </a>
+</div>
+
+
+ <!-- SLIDE 3 -->
+<div class="carousel-item">
+    <a href="/home/collection/metallic-pairs/">
+    <img 
+      src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769260818/HPW_-_Metllic_Pairs_k2ohkz.webp"
+      class="hero-banner"
+      alt="Women Party Wear"
+    >
+    </a>
+</div>
+
+
+  </div>
+
+  <!-- arrows -->
+  <button class="carousel-control-prev" type="button"
+          data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+  </button>
+
+  <button class="carousel-control-next" type="button"
+          data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+  </button>
+
+</div>
+
+<div class="brands">
+
+<img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1770014918/Strip_1_xn38wb.avif" class="custom-img">
+</div>
+
+<section class="trends-section">
+
+  <h2 class="section-title">Trends On The Radar</h2>
+  <p class="section-subtitle">Catch The Latest Buzz</p>
+
+  <div class="trends-wrapper">
+
+    <!-- left arrow -->
+<button class="nav-btn left" onclick="womenTrendsSlideLeft()">&#10094;</button>
+
+    <!-- slider -->
+    <div class="trends-slider" id="trendsSlider">
+<div class="trend-card">
+    <a href="/home/collection/banarasi-sarees/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769516905/Trends_-_Banarasi_Sarees_2_oznclb.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/festive-kurta-sets/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769516913/Trends_-_Festive_Kurta_Sets_2_rvqhz7.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/sheer-sarees/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769516922/Trends_-_Sheer_Sarees_0047f595-074a-4f09-ad18-33bb66f51bd8_uwfnou.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/summer-co-ords/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769516931/Trends_-_Sheer_Sarees-6_vbdlf0.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/play-with-petals/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769516945/Trends_-_Play_With_Petals_1_x75lnz.webp" alt="">
+    </a>
+</div>
+
+<div class="trend-card">
+    <a href="/home/collection/sheer-sarees/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769516922/Trends_-_Sheer_Sarees_0047f595-074a-4f09-ad18-33bb66f51bd8_uwfnou.webp" alt="">
+    </a>
+</div>
+
+
+    <!-- right arrow -->
+<button class="nav-btn right" onclick="womenTrendsSlideRight()">&#10095;</button>
+
+  </div>
+</section>
+
+
+
+
+<section class="women-collections-section">
+  <h2 class="women-section-title">Collections To Covet</h2>
+  <p class="women-section-subtitle">Handpicked Highlights For You</p>
+
+  <div class="women-collections-wrapper">
+
+    <div class="women-collection-card">
+    <a href="/home/collection/bridesmaid-picks/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769600209/Highlights_-_Bridesmaid_Picks_r46ntb.webp" alt="Bridesmaid Picks">
+    </a>
+</div>
+
+<div class="women-collection-card">
+    <a href="/home/collection/festive-opulence/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769600354/Highlights_-_Festive_Opulence_hyvmxl.webp" alt="Festive Opulence">
+    </a>
+</div>
+
+<div class="women-collection-card">
+    <a href="/home/collection/guest-of-honour/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769600225/Highlights_-_Guest_Of_Honour_75307358-9c2b-45b6-9db7-10f3edf67180_iwwolx.webp" alt="Guest Of Honour">
+    </a>
+</div>
+
+<div class="women-collection-card">
+    <a href="/home/collection/denim-obsessed/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769600406/Highlights_-_Denim_Obsessed_bbn2sb.webp" alt="Denim Obsessed">
+    </a>
+</div>
+
+<div class="women-collection-card">
+    <a href="/home/collection/seasonal-shades/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769600217/Highlights_-_Seasonal_Shades_137775a0-e30b-45ce-8f1f-a41121e0878f_k6xfom.webp" alt="Seasonal Shades">
+    </a>
+</div>
+
+      
+  
+
+</div>
+</section>
+<section class="women-india-collections-section women-india-pride-custom">
+  <h2 class="women-section-title-custom">From India, With Pride</h2>
+  <p class="women-section-subtitle-custom">Heritage Meets Global Edge</p>
+
+  <div class="women-collections-wrapper-custom">
+    <button class="women-nav-btn-custom left"
+            onclick="collectionLeftCustom('collectionSliderCustom')">&#10094;</button>
+
+    <div class="women-collections-slider-custom" id="collectionSliderCustom">
+    <div class="women-brand-card-custom">
+    <a href="/home/collection/anouk/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769682810/Top_Indian_Brands_-_Anouk_052e839b-8601-45d5-9aa9-30f9bea97c02_yvlemu.webp" alt="Anouk">
+    </a>
+</div>
+
+<div class="women-brand-card-custom">
+    <a href="/home/collection/libas/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769682820/Top_Indian_Brands_-_Libas_987412cc-bec7-4e0b-ab78-7ab667b48894_oharwe.webp" alt="Libas">
+    </a>
+</div>
+
+<div class="women-brand-card-custom">
+    <a href="/home/collection/indo-era/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769682812/Top_Indian_Brands_-IndoEra_mwdlln.webp" alt="Indo Era">
+    </a>
+</div>
+
+<div class="women-brand-card-custom">
+    <a href="/home/collection/sassafras/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769682830/Top_Indian_Brands_-_SASSAFRAS_g13fvs.webp" alt="Sassafras">
+    </a>
+</div>
+
+<div class="women-brand-card-custom">
+    <a href="/home/collection/stree/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769682967/Stree_9_Desktop_r7urhv.webp" alt="Stree">
+    </a>
+</div>
+
+<div class="women-brand-card-custom">
+    <a href="/home/collection/w/">
+    <img src="https://res.cloudinary.com/djlrhj4sx/image/upload/v1769682842/Top_Indian_Brands_-_W_e137e02d-9aa0-4ecd-ba28-4e9c8d29599e_v3vrk1.webp" alt="W">
+    </a>
+</div>
+
+    </div>
+
+    <button class="women-nav-btn-custom right"
+            onclick="collectionRightCustom('collectionSliderCustom')">&#10095;</button>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+{% block js %}
+<script src="{% static 'js/women_trand.js' %}"></script>
+{% endblock js %}
+{% endblock %}  

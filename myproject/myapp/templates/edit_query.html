@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}<title>Edit Query</title>{% endblock %}
+
+{% block content %}
+<div class="container mt-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+
+      <div class="card shadow">
+        <div class="card-header bg-warning text-dark text-center">
+          <h5>Edit Query</h5>
+        </div>
+
+        <div class="card-body">
+          <form method="post">
+            {% csrf_token %}
+
+            <div class="mb-3">
+              <label class="form-label">Update Query</label>
+              <textarea name="query" class="form-control" rows="4">{{ query.query_text }}</textarea>
+            </div>
+
+            <button class="btn btn-primary w-100">Update</button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</div>
+{% endblock %}

@@ -1,0 +1,206 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    {% block title %}
+    <title>Base Page</title>
+    {% endblock title %}
+
+    {% block css %}
+    {% endblock css %}
+    
+    <!-- Responsive CSS -->
+    <link rel="stylesheet" href="{% static 'css/responsive.css' %}">
+    
+    <!-- Search Bar Styles -->
+    
+</head>
+<style>
+ .search-container { 
+  position: relative;
+   flex: 0 0 250px;
+   } 
+   .search-container input { 
+    padding-right: 30px;
+     font-size: 14px;
+     } 
+     .search-results {
+       z-index: 1050;
+        }
+         @media (max-width: 768px) { 
+          .search-container { 
+            flex: 0 0 150px !important; 
+            }
+             }
+              </style>>
+<body>
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm py-1">
+  <div class="container-fluid px-4">
+
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold fs-4" href="{% url 'landing' %}"><span style="color:rgb(226, 103, 103)">Myntra</span></a>
+
+    <!-- Mobile Toggle -->
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+
+      <!-- Center Menu -->
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0 fw-semibold">
+        <li class="nav-item"><a class="nav-link" href="{% url 'home' %}">{{ LANG.home }}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'women' %}">{{ LANG.women }}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'men' %}">{{ LANG.men }}</a></li>
+        <li class="nav-item"><a class="nav-link" href="{% url 'kid' %}">{{ LANG.kids }}</a></li>
+      </ul>
+
+      <!-- Right Menu -->
+      <ul class="navbar-nav mb-2 mb-lg-0 ms-auto">
+        {% if request.session.user_id %}
+          <li class="nav-item"><a class="nav-link" href="{% url 'profile' %}">{{ LANG.profile }}</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'logout' %}">{{ LANG.logout }}</a></li>
+        {% else %}
+          <li class="nav-item"><a class="nav-link" href="{% url 'login' %}">{{ LANG.login }}</a></li>
+          <li class="nav-item"><a class="nav-link" href="{% url 'register' %}">{{ LANG.register }}</a></li>
+          
+        {% endif %}
+    <a class="nav-link" href="{% url 'admin_login' %}">Admin</a>
+
+      </ul>
+
+     
+      <!-- Language Toggle -->
+      <ul class="navbar-nav mb-2 mb-lg-0 ms-2">
+        <li class="nav-item dropdown">
+
+          <a class="nav-link dropdown-toggle" href="#" id="langDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            {% if request.session.lang == 'hi' %}हिं{% else %}EN{% endif %}
+          </a>
+          <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="langDropdown">
+            <li><a class="dropdown-item" href="{% url 'set_language' 'en' %}?next={{ request.get_full_path|urlencode }}">English (EN)</a></li>
+            <li><a class="dropdown-item" href="{% url 'set_language' 'hi' %}?next={{ request.get_full_path|urlencode }}">हिन्दी (HI)</a></li>
+          </ul>
+        </li>
+      </ul>
+
+
+      <!-- Icons -->
+      <ul class="navbar-nav flex-row gap-4 text-center">
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'wishlist_page' %}">
+            <i class="fa-regular fa-heart fs-5 d-block"></i>
+            <small>{{ LANG.wishlist }}</small>
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="{% url 'cart_page' %}">
+            <i class="fa-solid fa-bag-shopping fs-5 d-block"></i>
+            <small>{{ LANG.bag }}</small>
+          </a>
+        </li>
+
+      </ul>
+
+    </div>
+  </div>
+</nav>
+
+<div class="free-shipping-bar">
+  {{ LANG.free_shipping }}
+</div>
+
+{% block content %}
+<h4 class="text-center mt-4">Base Page Content</h4>
+{% endblock content %}
+
+<footer style="margin-top:40px; padding:40px 80px 80px 80px; font-family:Arial, sans-serif; color:#555; background:#dccaca;">
+  <div style="display:flex; justify-content:space-between; gap:60px; flex-wrap:wrap;">
+
+    <!-- Customer Policies -->
+    <div>
+      <h4 style="font-size:13px; font-weight:bold; margin-bottom:15px; color:#282c3f;">CUSTOMER POLICIES</h4>
+      <ul style="list-style:none; padding:0; margin:0;">
+        <li style="margin-bottom:10px;">Contact Us</li>
+        <li style="margin-bottom:10px;">FAQ</li>
+        <li style="margin-bottom:10px;">Terms of Use</li>
+        <li style="margin-bottom:10px;">Track Orders</li>
+        <li style="margin-bottom:10px;">Shipping</li>
+        <li style="margin-bottom:10px;">Order Cancellation</li>
+        <li style="margin-bottom:10px;">Referral Program</li>
+        <li style="margin-bottom:10px;">Return & Exchange</li>
+        <li style="margin-bottom:10px;">Privacy Notice</li>
+        <li style="margin-bottom:10px;">Cookie Notice</li>
+        <li style="margin-bottom:10px;">Privacy Centre</li>
+      </ul>
+    </div>
+
+    <!-- Keep in Touch -->
+    <div>
+      <h4 style="font-size:13px; font-weight:bold; margin-bottom:15px; color:#282c3f;">KEEP IN TOUCH</h4>
+      <div>
+        <i class="fab fa-facebook-f" style="font-size:20px; margin-right:15px;"></i>
+        <i class="fab fa-youtube" style="font-size:20px; margin-right:15px;"></i>
+        <i class="fab fa-instagram" style="font-size:20px;"></i>
+      </div>
+    </div>
+
+    <!-- Original Guarantee -->
+    <div style="display:flex; align-items:center; gap:15px; max-width:260px;">
+      <img src="https://i.imgur.com/6qZ6w0M.png" style="width:48px;">
+      <p style="font-size:14px; line-height:1.4;">
+        <b>100% ORIGINAL</b> guarantee for all products at myntraglobal.com
+      </p>
+    </div>
+
+  </div>
+
+  <hr style="margin:40px 0; border:none; border-top:1px solid #eaeaec;">
+
+  <!-- Popular Searches -->
+  <div>
+    <h4 style="font-size:13px; font-weight:bold; margin-bottom:15px; color:#282c3f;">POPULAR SEARCHES</h4>
+    <p style="font-size:14px; line-height:1.8;">
+      Shirts | T-shirts | Blazers | Jackets | Jeans | Shorts | Track Pants | Trousers |
+      Kurtas | Kurta Sets | Nehru Jackets | Suits | Casual Shoes | Formal Shoes | Sandals |
+      Flip Flop | Backpacks | Duffel Bags | Sarees | Kurtis | Lehenga Choli | Ethnic Dresses |
+      Co-ords | Dresses | Jumpsuits | Tops | Coats | Skirts | Ballerinas | Boots | Flats |
+      Heels | Clutches | Handbags | Laptop Bags | Wallets | Clothing Set | Dungarees |
+      Tracksuits | Rompers | Sleep Suits | Bedsheets | Blankets, Quilts & Dohars |
+      Pillow Covers | Bath Towels | Bath Robes | Hand Towels | Face Towels | Towel Sets |
+      Curtains & Sheers | Cushion Covers | Sofa Covers | Table Covers
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Search Script -->
+
+
+{% block js %}
+{% endblock js %}
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,73 @@
+{{data.id}}
+{{data.name}}
+
+<form action="{% url 'query' pk=id %}">
+    <button type="submit">Add Query</button>
+</form>
+
+{% if query %}
+<form action="{% url 'query_data' pk=data.id %}" method="post">
+
+    {% csrf_token %}
+    
+    <label for="name">Name</label>
+    <input type="text" name="name" value="{{data.name}}" readonly><br/>
+
+    <label for="email">Email</label>
+    <input type="text" name="email" value="{{data.email}}" readonly><br/>
+
+    <label for="query">Query</label>
+    <input type="text" name="query"><br/>
+
+    <button type="submit">Submit</button>
+</form>
+{% endif %}
+<a href="{% url 'show_query' pk=id %}">Show Query</a>
+
+{% if  aq %}
+<table>
+    <thead>
+        <tr>
+            <td>s.no</td>
+            <td>name</td>
+            <td>email</td>
+            <td>query</td>  
+            <td>edit</td>
+            <td>delete</td>
+        </tr>
+
+    </thead>
+{% for i in aq %}
+<tr>
+    <td>{{forloop.counter}}</td>
+    <td>{{i.name}}</td>
+    <td>{{i.email}}</td>
+    <!-- <td>{{i.delete}}</td> -->
+    <td>{{i.query}}</td>
+    <td><button><a href="{% url 'edit' pk=i.id %}">edit</a></button></td>
+     <td><button><a href="{% url 'delete' pk=i.id %}">Delete</a></button></td>
+</tr>
+{% endfor %}
+</table>
+{% endif %}
+
+
+{% if eq %}
+<form action="{% url 'update_data' pk=eq.id %}" method="POST" >
+
+    {% csrf_token %}
+    
+    <label for="name">Name</label>
+    <input type="text" name="name" value="{{eq.name}}" ><br/><br/>
+
+    <label for="email">Email</label>
+    <input type="text" name="email" value="{{eq.email}}" ><br/><br/>
+
+    <label for="query">query</label>
+    <input type="text" name="query"><br/><br/>
+
+    <button type="submit">update</button>
+
+</form>
+{% endif %} 
+
